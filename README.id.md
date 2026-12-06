@@ -117,3 +117,4 @@ Notebook berhasil dijalankan bila bagian 3 mencetak `ICC = 0.0821` dan bagian 9 
 | [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) | Notebook analisis Python lengkap dengan output |
 | [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx) | Dataset (900 siswa, 30 sekolah) |
 | [`README.md`](README.md), [`README.id.md`](README.id.md) | Dokumentasi dalam bahasa Inggris dan Indonesia |
+| [`CHANGELOG.id.md`](CHANGELOG.id.md), [`CHANGELOG.md`](CHANGELOG.md) | Riwayat perubahan per commit dalam bahasa Indonesia dan Inggris |
