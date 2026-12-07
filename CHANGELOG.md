@@ -6,44 +6,128 @@ Commit-by-commit change history and modified files in this repository (newest fi
 
 Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
-## `808da1e` · 2026-11-30 — Fix swapped axis title on horizontal Simulator contribution chart
+## Contents
 
-- **Summary:** Corrected the swapped axis title on the Simulator's horizontal variance contribution bar chart in `index.html`.
-- **Changed files (1):**
-  - `M` `index.html`
+- [2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
+- [`5c2d7db` · 2026-12-06 — Add bilingual per-commit changelogs and link from READMEs](#5c2d7db-2026-12-06-add-bilingual-per-commit-changelogs-and-link-from-readmes)
+- [`808da1e` · 2026-11-30 — Fix swapped axis title on horizontal Simulator contribution chart](#808da1e-2026-11-30-fix-swapped-axis-title-on-horizontal-simulator-contribution-chart)
+- [`61d6e8b` · 2026-11-26 — Reorganize bilingual README around findings, dashboard guide, and local run steps](#61d6e8b-2026-11-26-reorganize-bilingual-readme-around-findings-dashboard-guide-and-local-run-steps)
+- [`b6875ed` · 2026-11-24 — Add analysis notebook and data, document how to reproduce](#b6875ed-2026-11-24-add-analysis-notebook-and-data-document-how-to-reproduce)
+- [`a0bdc4c` · 2026-11-24 — Align dashboard with Python notebook and add Indonesian README](#a0bdc4c-2026-11-24-align-dashboard-with-python-notebook-and-add-indonesian-readme)
+- [`872ade5` · 2026-11-06 — Upload initial README](#872ade5-2026-11-06-upload-initial-readme)
+- [`3680612` · 2026-10-08 — Upload initial HTML dashboard](#3680612-2026-10-08-upload-initial-html-dashboard)
 
-## `61d6e8b` · 2026-11-26 — Reorganize bilingual README around findings, dashboard guide, and local run steps
+---
 
-- **Summary:** Restructured `README.md` and `README.id.md` with key findings, dashboard instructions, and local server setup steps.
-- **Changed files (2):**
-  - `M` `README.id.md`
-  - `M` `README.md`
+## 2026-12-07: Overhaul bilingual changelogs with navigation and annotated file lists
 
-## `b6875ed` · 2026-11-24 — Add analysis notebook and data, document how to reproduce
+Overhauled both changelogs into structured commit-by-commit documentation with clickable Table of Contents navigation, narrative overviews, change breakdowns, and annotated changed-file lists.
 
-- **Summary:** Added `FINAL_RASIO.ipynb` and `Final Round Data.xlsx`, and added reproduction instructions to `README.md` and `README.id.md`.
-- **Changed files (4):**
-  - `A` `FINAL_RASIO.ipynb`
-  - `A` `Final Round Data.xlsx`
-  - `M` `README.id.md`
-  - `M` `README.md`
+### What changed
 
-## `a0bdc4c` · 2026-11-24 — Align dashboard with Python notebook and add Indonesian README
+- **Table of Contents & anchor consistency (`CHANGELOG.md`, `CHANGELOG.id.md`):** Added `Contents` / `Daftar Isi` sections at the top with single-hyphen anchors matching every `## ` commit heading.
+- **Narrative summaries & file explanations (`CHANGELOG.md`, `CHANGELOG.id.md`):** Added plain-word overviews, `What changed` / `Ringkasan perubahan` bullets for multi-file commits, and concise explanations for every changed file.
 
-- **Summary:** Updated `index.html` to align dashboard calculations with the Python multilevel analysis, added `README.id.md`, and updated `README.md`.
-- **Changed files (3):**
-  - `A` `README.id.md`
-  - `M` `README.md`
-  - `M` `index.html`
+### Changed files (2)
 
-## `872ade5` · 2026-11-06 — Upload initial README.md
+- `M` `CHANGELOG.id.md` — Overhauled Indonesian changelog with Table of Contents, narrative summaries, and per-file annotations
+- `M` `CHANGELOG.md` — Overhauled English changelog with Table of Contents, narrative summaries, and per-file annotations
 
-- **Summary:** Added `README.md` describing the two-level linear mixed model analysis of 900 students across 30 schools.
-- **Changed files (1):**
-  - `A` `README.md`
+---
 
-## `3680612` · 2026-10-08 — Upload initial HTML dashboard
+## `5c2d7db` (2026-12-06): Add bilingual per-commit changelogs and link from READMEs
 
-- **Summary:** Uploaded the initial self-contained interactive `index.html` dashboard.
-- **Changed files (1):**
-  - `A` `index.html`
+Added bilingual per-commit changelogs (`CHANGELOG.md` and `CHANGELOG.id.md`) recording the six prior commits and linked them from both READMEs.
+
+### What changed
+
+- **Initial bilingual changelogs (`CHANGELOG.md`, `CHANGELOG.id.md`):** Documented every commit from initial dashboard upload through the Simulator axis fix.
+- **README cross-links (`README.md`, `README.id.md`):** Added changelog links to both English and Indonesian documentation.
+
+### Changed files (4)
+
+- `A` `CHANGELOG.id.md` — Created initial per-commit Indonesian changelog
+- `A` `CHANGELOG.md` — Created initial per-commit English changelog
+- `M` `README.id.md` — Linked `CHANGELOG.id.md` from Indonesian README
+- `M` `README.md` — Linked `CHANGELOG.md` from English README
+
+---
+
+## `808da1e` (2026-11-30): Fix swapped axis title on horizontal Simulator contribution chart
+
+Corrected the swapped x- and y-axis titles on the horizontal variance contribution bar chart inside the Simulator tab in `index.html`.
+
+### Changed files (1)
+
+- `M` `index.html` — Swapped horizontal bar chart axis labels back to the right axes in the Simulator tab
+
+---
+
+## `61d6e8b` (2026-11-26): Reorganize bilingual README around findings, dashboard guide, and local run steps
+
+Restructured both `README.md` and `README.id.md` to highlight key multilevel modeling findings first, document all 12 dashboard tabs and Simulator controls, and provide clear local HTTP server instructions.
+
+### What changed
+
+- **Findings-first README structure (`README.md`, `README.id.md`):** Brought research questions, M1–M4 model comparison tables, robustness checks, and recommendations to the top.
+- **Dashboard & local run guide (`README.md`, `README.id.md`):** Added a grouped guide to the 12 dashboard tabs, Simulator controls, limitations, and `python -m http.server 8000` setup.
+
+### Changed files (2)
+
+- `M` `README.id.md` — Reorganized Indonesian README around key findings, 12-tab guide, and local run steps
+- `M` `README.md` — Reorganized English README around key findings, 12-tab guide, and local run steps
+
+---
+
+## `b6875ed` (2026-11-24): Add analysis notebook and data, document how to reproduce
+
+Added the Python multilevel analysis notebook and underlying Excel dataset to the repository, and documented step-by-step reproduction instructions in both READMEs.
+
+### What changed
+
+- **Analysis notebook & dataset (`FINAL_RASIO.ipynb`, `Final Round Data.xlsx`):** Added the `statsmodels` `MixedLM` notebook and the 900-student, 30-school survey workbook.
+- **Reproduction docs (`README.md`, `README.id.md`):** Documented Python package dependencies and notebook execution steps in English and Indonesian.
+
+### Changed files (4)
+
+- `A` `FINAL_RASIO.ipynb` — Added Jupyter notebook running M1–M4 `MixedLM` models, robustness checks, and diagnostics
+- `A` `Final Round Data.xlsx` — Added raw 900-student, 30-school survey dataset
+- `M` `README.id.md` — Added Python reproduction steps and dataset/notebook links in Indonesian
+- `M` `README.md` — Added Python reproduction steps and dataset/notebook links in English
+
+---
+
+## `a0bdc4c` (2026-11-24): Align dashboard with Python notebook and add Indonesian README
+
+Aligned the embedded model estimates in `index.html` with the Python `statsmodels` `MixedLM` notebook outputs (including M4 variances `tau00 = 1.876` and `sigma^2 = 0.365`), updated `README.md`, and created `README.id.md`.
+
+### What changed
+
+- **Dashboard calculation alignment (`index.html`):** Updated embedded M4 variance figures and model outputs to match the Python notebook.
+- **Bilingual README setup (`README.md`, `README.id.md`):** Added the `English · Bahasa Indonesia` switcher, updated `README.md` tables to match `MixedLM` estimates, and created `README.id.md`.
+
+### Changed files (3)
+
+- `A` `README.id.md` — Created Indonesian README explaining the multilevel analysis and dashboard
+- `M` `README.md` — Updated model tables to match Python `MixedLM` outputs and added Indonesian language link
+- `M` `index.html` — Synchronized embedded M4 variance and dashboard values with the Python notebook
+
+---
+
+## `872ade5` (2026-11-06): Upload initial README
+
+Added `README.md` summarizing the two-level linear mixed model analysis of 900 students across 30 schools, covering variance decomposition, student/school predictors, and the random slope for study hours.
+
+### Changed files (1)
+
+- `A` `README.md` — Added initial English README documenting the two-level mixed model analysis
+
+---
+
+## `3680612` (2026-10-08): Upload initial HTML dashboard
+
+Uploaded the initial self-contained interactive HTML dashboard (`index.html`) for exploring the mathematics achievement multilevel analysis.
+
+### Changed files (1)
+
+- `A` `index.html` — Uploaded initial self-contained HTML dashboard with inline Chart.js and styles
