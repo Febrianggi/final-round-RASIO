@@ -16,13 +16,13 @@ Analisis multilevel (*linear mixed model*) dan dashboard HTML interaktif yang me
 3. **Apakah karakteristik sekolah menjelaskan perbedaan antarsekolah?**
    Sebagian. `teacher_exp` merupakan prediktor positif yang konsisten di berbagai spesifikasi, sedangkan `facility` bernilai positif tetapi tidak konsisten signifikan.
 4. **Apakah perbedaan antarsekolah masih tersisa setelah memperhitungkan kedua level?**
-   Ya. Sekitar **62%** varians sekolah awal masih tersisa dan signifikan (`p < 0,001`).
+   Ya. Varians intersep sekolah M3 tersisa **62%** dari M1 (1,957/3,165, p < 0,001). Pada M4, untuk jam belajar baku z, varians sekolah V(z) = 1,87606 + 2 × 0,50237 z + 0,14732 z². Saat z = 0, nilainya sekitar 59,27% dari M1. ICC M4 bergantung pada jam belajar.
 
 ## Temuan utama
 
 | Besaran | M1 (Null) | M2 (Siswa) | M3 (Lengkap) | M4 (+ Random slope) |
 |---|---:|---:|---:|---:|
-| Varians sekolah (`tau00`) | 3,165 | 2,340 | 1,957 | 1,876 |
+| Varians intersep sekolah (`tau00`) | 3,165 | 2,340 | 1,957 | 1,876 (z = 0) |
 | Varians siswa (`sigma^2`) | 35,408 | 0,507 | 0,507 | 0,365 |
 | AIC (ML) | 5808,4 | 2099,7 | 2096,3 | 1834,5 |
 | BIC (ML) | 5822,8 | 2133,3 | 2139,5 | 1887,3 |
@@ -40,14 +40,14 @@ Efek tetap pada M3 (per 1 SD tiap prediktor):
 
 - **Kekokohan efek sekolah:** `teacher_exp` tetap signifikan di keempat spesifikasi (M3, M4, OLS *cluster-robust*, dan regresi dua tahap rata-rata sekolah) serta pada **29 dari 30** refit *leave-one-school-out*. `facility` hanya signifikan di M4 dan **2 dari 30** refit; dengan 30 sekolah, kuasa uji level 2 terbatas, jadi tidak signifikan tidak berarti efeknya nol.
 - **Manfaat jam belajar berbeda antarsekolah (M4):** Menambahkan *random slope* sekolah untuk `study_hours` memperbaiki kecocokan model secara tajam (`LRT = 265,8, p < 0,001`). Rata-rata slope `0,310` per SD dengan simpangan baku antarsekolah `0,384`, menandakan tambahan jam belajar memberi dampak berbeda di tiap sekolah. *Random slope* untuk `ses` dan `prior_score` tidak didukung data.
-- **Diagnostik:** Residual dan efek acak sekolah lolos uji normalitas Shapiro-Wilk, hubungannya linear, dan VIF terbesar `1,10`. M3 gagal pada homoskedastisitas antarsekolah (`Levene p < 0,001`), lalu teratasi di M4 (`Levene p = 0,348`).
+- **Diagnostik:** Residual dan efek acak sekolah lolos uji normalitas Shapiro-Wilk, hubungannya linear, dan VIF terbesar `1,10`. Levene mendeteksi heterogenitas varians residual antarsekolah pada M3 (p < 0,001) dan tidak lagi mendeteksinya pada M4 (p = 0,348). Kesamaan varians belum terbukti.
 
 ### Rekomendasi
 
 - Prioritaskan dukungan di tingkat siswa, terutama bagi siswa berlatar belakang SES rendah dan kemampuan awal lemah.
 - Investasikan pada kualitas dan pengalaman guru sebagai faktor sekolah yang paling konsisten.
 - Rancang program jam belajar secara spesifik per sekolah, bukan satu pola seragam.
-- Teliti faktor sekolah tambahan karena 62% varians sekolah awal belum terjelaskan.
+- Teliti faktor sekolah tambahan karena 62% varians intersep M1 pada M3 belum terjelaskan.
 
 ## Cara membaca dashboard
 

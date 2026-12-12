@@ -8,7 +8,8 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ## Contents
 
-- [2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
+- [2026-12-12: Distinguish school intercept and random slope variance](#2026-12-12-distinguish-school-intercept-and-random-slope-variance)
+- [`f622f9b` · 2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#f622f9b-2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
 - [`5c2d7db` · 2026-12-06 — Add bilingual per-commit changelogs and link from READMEs](#5c2d7db-2026-12-06-add-bilingual-per-commit-changelogs-and-link-from-readmes)
 - [`808da1e` · 2026-11-30 — Fix swapped axis title on horizontal Simulator contribution chart](#808da1e-2026-11-30-fix-swapped-axis-title-on-horizontal-simulator-contribution-chart)
 - [`61d6e8b` · 2026-11-26 — Reorganize bilingual README around findings, dashboard guide, and local run steps](#61d6e8b-2026-11-26-reorganize-bilingual-readme-around-findings-dashboard-guide-and-local-run-steps)
@@ -19,7 +20,25 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ---
 
-## 2026-12-07: Overhaul bilingual changelogs with navigation and annotated file lists
+## 2026-12-12: Distinguish school intercept and random slope variance
+
+The 62% ratio compares M3 with M1. M4 depends on standardized study time.
+
+### What changed
+
+- **Method (`FINAL_RASIO.ipynb`)** Compute the random slope variance function and its ratio at mean study time.
+- **Interpretation (`index.html`)** Describe the Levene result without asserting equality of residual variances.
+
+### Changed files (6)
+
+- `M` `CHANGELOG.id.md` — Record this revision and link the preceding commit.
+- `M` `CHANGELOG.md` — Record this revision and link the preceding commit.
+- `M` `FINAL_RASIO.ipynb` — Compute the random slope variance function and its ratio at mean study time.
+- `M` `README.id.md` — Compute the random slope variance function and its ratio at mean study time. Describe the Levene result without asserting equality of residual variances.
+- `M` `README.md` — Compute the random slope variance function and its ratio at mean study time. Describe the Levene result without asserting equality of residual variances.
+- `M` `index.html` — Describe the Levene result without asserting equality of residual variances.
+
+## `f622f9b` (2026-12-07): Overhaul bilingual changelogs with navigation and annotated file lists
 
 Overhauled both changelogs into structured commit-by-commit documentation with clickable Table of Contents navigation, narrative overviews, change breakdowns, and annotated changed-file lists.
 

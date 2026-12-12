@@ -16,13 +16,13 @@ A multilevel (linear mixed model) analysis and interactive HTML dashboard examin
 3. **Do school characteristics explain between-school differences?**
    Partly. `teacher_exp` is a robust positive predictor across specifications, whereas `facility` is positive but not consistently significant.
 4. **Do between-school differences remain after accounting for both levels?**
-   Yes. About **62%** of the initial school variance remains (`p < 0.001`).
+   Yes. M3 retains **62%** of the M1 school intercept variance (1.957/3.165, p < 0.001). In M4, at standardized study hours z, school variance is V(z) = 1.87606 + 2 × 0.50237 z + 0.14732 z². At z = 0 it is about 59.27% of M1. M4 has no single ICC for all study hours.
 
 ## Key findings
 
 | Quantity | M1 (Null) | M2 (Student) | M3 (Full) | M4 (+ Random slope) |
 |---|---:|---:|---:|---:|
-| School variance (`tau00`) | 3.165 | 2.340 | 1.957 | 1.876 |
+| School intercept variance (`tau00`) | 3.165 | 2.340 | 1.957 | 1.876 (z = 0) |
 | Student variance (`sigma^2`) | 35.408 | 0.507 | 0.507 | 0.365 |
 | AIC (ML) | 5808.4 | 2099.7 | 2096.3 | 1834.5 |
 | BIC (ML) | 5822.8 | 2133.3 | 2139.5 | 1887.3 |
@@ -40,14 +40,14 @@ Fixed effects in M3 (per 1 SD of each predictor):
 
 - **School-effect robustness:** `teacher_exp` stays significant in all four checks (M3, M4, cluster-robust OLS, and two-stage school-mean regression) and in **29 of 30** leave-one-school-out refits. `facility` is significant only in M4 and in **2 of 30** leave-one-school-out refits; with 30 schools, level-2 power is limited, so non-significance does not prove zero effect.
 - **Varying study-hours payoff (M4):** Adding a school-level random slope for `study_hours` improves fit strongly (`LRT = 265.8, p < 0.001`). The average slope is `0.310` per SD with a between-school SD of `0.384`, meaning extra study time pays off very differently across schools. Random slopes for `ses` and `prior_score` are not supported.
-- **Diagnostics:** Residuals and school random effects pass Shapiro-Wilk normality checks, relationships are linear, and the largest VIF is `1.10`. M3 fails cross-school homoscedasticity (`Levene p < 0.001`), which M4 resolves (`Levene p = 0.348`).
+- **Diagnostics:** Residuals and school random effects pass Shapiro-Wilk normality checks, relationships are linear, and the largest VIF is `1.10`. Levene detects residual variance heterogeneity across schools in M3 (p < 0.001) and no longer detects it in M4 (p = 0.348). Equal variances remain unproven.
 
 ### Recommendations
 
 - Prioritize student-level support, especially for students from lower-SES households and weaker prior scores.
 - Invest in teacher quality and experience, the most robust school-level factor.
 - Tailor study-hours programmes per school rather than using a one-size-fits-all target.
-- Investigate additional school factors, since 62% of initial school variance remains unexplained.
+- Investigate additional school factors, since 62% of M1 school intercept variance in M3 remains unexplained.
 
 ## How to read the dashboard
 
