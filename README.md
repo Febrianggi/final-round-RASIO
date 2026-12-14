@@ -118,3 +118,8 @@ A successful run prints `ICC = 0.0821` in section 3 and reproduces the exact M1â
 | [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx) | Dataset (900 students, 30 schools) |
 | [`README.md`](README.md), [`README.id.md`](README.id.md) | Documentation in English and Indonesian |
 | [`CHANGELOG.md`](CHANGELOG.md), [`CHANGELOG.id.md`](CHANGELOG.id.md) | Commit-by-commit change history in English and Indonesian |
+| [`LICENSE`](LICENSE) | MIT License for the code |
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). Data, images, and libraries from other sources keep their own licenses and terms.

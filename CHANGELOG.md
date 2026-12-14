@@ -8,7 +8,8 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ## Contents
 
-- [2026-12-12: Distinguish school intercept and random slope variance](#2026-12-12-distinguish-school-intercept-and-random-slope-variance)
+- [2026-12-14: Add MIT License](#2026-12-14-add-mit-license)
+- [`91829f2` (2026-12-12): Distinguish school intercept and random slope variance](#91829f2-2026-12-12-distinguish-school-intercept-and-random-slope-variance)
 - [`f622f9b` · 2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#f622f9b-2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
 - [`5c2d7db` · 2026-12-06 — Add bilingual per-commit changelogs and link from READMEs](#5c2d7db-2026-12-06-add-bilingual-per-commit-changelogs-and-link-from-readmes)
 - [`808da1e` · 2026-11-30 — Fix swapped axis title on horizontal Simulator contribution chart](#808da1e-2026-11-30-fix-swapped-axis-title-on-horizontal-simulator-contribution-chart)
@@ -20,7 +21,21 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ---
 
-## 2026-12-12: Distinguish school intercept and random slope variance
+## 2026-12-14: Add MIT License
+
+Added an MIT License for the code, so others may reuse it as long as the copyright notice stays with it. Both READMEs now have a License section, which also says that data, images, and libraries from other sources keep their own terms.
+
+### Changed files (5)
+
+- `A` `LICENSE` — MIT License text with the copyright holders
+- `M` `README.md` — Added the License section and listed `LICENSE` in the repository structure
+- `M` `README.id.md` — Same changes in Indonesian
+- `M` `CHANGELOG.md` — Backfilled the previous commit hash and added this entry
+- `M` `CHANGELOG.id.md` — Same changes in Indonesian
+
+---
+
+## `91829f2` (2026-12-12): Distinguish school intercept and random slope variance
 
 The 62% ratio compares M3 with M1. M4 depends on standardized study time.
 

@@ -8,7 +8,8 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ## Daftar Isi
 
-- [2026-12-12: Membedakan varians intersep dan lereng acak sekolah](#2026-12-12-membedakan-varians-intersep-dan-lereng-acak-sekolah)
+- [2026-12-14: Menambahkan Lisensi MIT](#2026-12-14-menambahkan-lisensi-mit)
+- [`91829f2` (2026-12-12): Membedakan varians intersep dan lereng acak sekolah](#91829f2-2026-12-12-membedakan-varians-intersep-dan-lereng-acak-sekolah)
 - [`f622f9b` · 2026-12-07 — Pembaruan catatan perubahan dwibahasa dengan daftar isi dan penjelasan berkas](#f622f9b-2026-12-07-pembaruan-catatan-perubahan-dwibahasa-dengan-daftar-isi-dan-penjelasan-berkas)
 - [`5c2d7db` · 2026-12-06 — Menambahkan catatan perubahan dwibahasa per commit dan tautan dari README](#5c2d7db-2026-12-06-menambahkan-catatan-perubahan-dwibahasa-per-commit-dan-tautan-dari-readme)
 - [`808da1e` · 2026-11-30 — Memperbaiki judul sumbu yang tertukar pada grafik kontribusi horizontal di Simulator](#808da1e-2026-11-30-memperbaiki-judul-sumbu-yang-tertukar-pada-grafik-kontribusi-horizontal-di-simulator)
@@ -20,7 +21,21 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ---
 
-## 2026-12-12: Membedakan varians intersep dan lereng acak sekolah
+## 2026-12-14: Menambahkan Lisensi MIT
+
+Menambahkan Lisensi MIT untuk kode, sehingga orang lain boleh memakainya ulang asalkan pemberitahuan hak cipta tetap disertakan. Kedua README kini punya bagian Lisensi, yang juga menyebutkan bahwa data, gambar, dan pustaka dari sumber lain tetap mengikuti ketentuan masing-masing.
+
+### Berkas berubah (5)
+
+- `A` `LICENSE` — Teks Lisensi MIT beserta pemegang hak cipta
+- `M` `README.md` — Menambahkan bagian License dan mencantumkan `LICENSE` di struktur repositori
+- `M` `README.id.md` — Perubahan yang sama dalam bahasa Indonesia
+- `M` `CHANGELOG.md` — Mengisi hash commit sebelumnya dan menambahkan entri ini
+- `M` `CHANGELOG.id.md` — Perubahan yang sama dalam bahasa Indonesia
+
+---
+
+## `91829f2` (2026-12-12): Membedakan varians intersep dan lereng acak sekolah
 
 Rasio 62% membandingkan M3 dengan M1. Varians M4 bergantung pada jam belajar baku.
 
