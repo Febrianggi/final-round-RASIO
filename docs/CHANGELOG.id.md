@@ -8,7 +8,8 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ## Daftar Isi
 
-- [2026-12-14: Menambahkan Lisensi MIT](#2026-12-14-menambahkan-lisensi-mit)
+- [2026-12-16: Merapikan lokasi berkas](#2026-12-16-merapikan-lokasi-berkas)
+- [`f571845` (2026-12-14): Menambahkan Lisensi MIT](#f571845-2026-12-14-menambahkan-lisensi-mit)
 - [`91829f2` (2026-12-12): Membedakan varians intersep dan lereng acak sekolah](#91829f2-2026-12-12-membedakan-varians-intersep-dan-lereng-acak-sekolah)
 - [`f622f9b` · 2026-12-07 — Pembaruan catatan perubahan dwibahasa dengan daftar isi dan penjelasan berkas](#f622f9b-2026-12-07-pembaruan-catatan-perubahan-dwibahasa-dengan-daftar-isi-dan-penjelasan-berkas)
 - [`5c2d7db` · 2026-12-06 — Menambahkan catatan perubahan dwibahasa per commit dan tautan dari README](#5c2d7db-2026-12-06-menambahkan-catatan-perubahan-dwibahasa-per-commit-dan-tautan-dari-readme)
@@ -21,7 +22,24 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ---
 
-## 2026-12-14: Menambahkan Lisensi MIT
+## 2026-12-16: Merapikan lokasi berkas
+
+Merapikan berkas root ke `docs/` (README Indonesia dan catatan perubahan), `data/` (`Final Round Data.xlsx`), dan `notebooks/` (`FINAL_RASIO.ipynb`), serta memperbarui jalur baca data di notebook dan tautan README.
+
+### Berkas berubah (8)
+
+- `M` `README.md` — Memperbarui tautan relatif dan struktur repositori
+- `R` `Final Round Data.xlsx` -> `data/Final Round Data.xlsx` — Dipindahkan dari `Final Round Data.xlsx` ke `data/Final Round Data.xlsx`
+- `R` `CHANGELOG.id.md` -> `docs/CHANGELOG.id.md` — Dipindahkan dari `CHANGELOG.id.md` ke `docs/CHANGELOG.id.md`
+- `M` `docs/CHANGELOG.id.md` — Mengisi hash commit sebelumnya dan mencatat penataan lokasi berkas
+- `R` `CHANGELOG.md` -> `docs/CHANGELOG.md` — Dipindahkan dari `CHANGELOG.md` ke `docs/CHANGELOG.md`
+- `M` `docs/CHANGELOG.md` — Mengisi hash commit sebelumnya dan mencatat penataan lokasi berkas
+- `R` `README.id.md` -> `docs/README.id.md` — Dipindahkan dari `README.id.md` ke `docs/README.id.md`
+- `R` `FINAL_RASIO.ipynb` -> `notebooks/FINAL_RASIO.ipynb` — Dipindahkan dari `FINAL_RASIO.ipynb` ke `notebooks/FINAL_RASIO.ipynb`
+
+---
+
+## `f571845` (2026-12-14): Menambahkan Lisensi MIT
 
 Menambahkan Lisensi MIT untuk kode, sehingga orang lain boleh memakainya ulang asalkan pemberitahuan hak cipta tetap disertakan. Kedua README kini punya bagian Lisensi, yang juga menyebutkan bahwa data, gambar, dan pustaka dari sumber lain tetap mengikuti ketentuan masing-masing.
 

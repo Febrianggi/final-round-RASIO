@@ -1,11 +1,11 @@
 # Multilevel Analysis of Students' Mathematics Achievement
 
-**English** · [Bahasa Indonesia](README.id.md)
+**English** · [Bahasa Indonesia](docs/README.id.md)
 
 A multilevel (linear mixed model) analysis and interactive HTML dashboard examining what drives mathematics scores across 900 students nested in 30 schools, and whether interventions should target students, schools, or both.
 
 - **Interactive dashboard file:** [`index.html`](index.html)
-- **Analysis notebook & data:** [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) · [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx)
+- **Analysis notebook & data:** [`notebooks/FINAL_RASIO.ipynb`](notebooks/FINAL_RASIO.ipynb) · [`data/Final Round Data.xlsx`](data/Final%20Round%20Data.xlsx)
 
 ## Research questions and answers
 
@@ -74,7 +74,7 @@ A survey sampled 30 schools and 30 students per school (900 students total), wit
 | 2, school | `facility` | Quality of learning facilities |
 | 2, school | `teacher_exp` | Years of mathematics teacher experience |
 
-Level-1 predictors are z-scored across the 900 students and level-2 predictors across the 30 schools, so coefficients represent effects per 1 SD. All four linear mixed models (M1 Null, M2 Student, M3 Full, M4 + random `study_hours` slope) are fitted with Python `statsmodels` `MixedLM` (REML for estimation; ML for LRT, AIC, and BIC), supported by cluster-robust OLS, two-stage regression, leave-one-school-out refits, and an exploratory contextual model. In [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx), column names use dots (`study.hours`, `prior.score`, `teacher.exp`, `math.score`), which the notebook renames with underscores.
+Level-1 predictors are z-scored across the 900 students and level-2 predictors across the 30 schools, so coefficients represent effects per 1 SD. All four linear mixed models (M1 Null, M2 Student, M3 Full, M4 + random `study_hours` slope) are fitted with Python `statsmodels` `MixedLM` (REML for estimation; ML for LRT, AIC, and BIC), supported by cluster-robust OLS, two-stage regression, leave-one-school-out refits, and an exploratory contextual model. In [`data/Final Round Data.xlsx`](data/Final%20Round%20Data.xlsx), column names use dots (`study.hours`, `prior.score`, `teacher.exp`, `math.score`), which the notebook renames with underscores.
 
 ## Limitations
 
@@ -98,10 +98,10 @@ Then open http://localhost:8000 in your browser (stop with `Ctrl+C`). Because `i
 
 ### 2. Reproduce the analysis notebook
 
-The full Python workflow lives in [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb):
+The full Python workflow lives in [`notebooks/FINAL_RASIO.ipynb`](notebooks/FINAL_RASIO.ipynb):
 
-- **Google Colab:** Open [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) and run all cells. When prompted in the data cell, upload [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx).
-- **Local Jupyter:** Keep `FINAL_RASIO.ipynb` and `Final Round Data.xlsx` in the same folder, install dependencies if needed, and run all cells top to bottom:
+- **Google Colab:** Open [`notebooks/FINAL_RASIO.ipynb`](notebooks/FINAL_RASIO.ipynb) and run all cells. When prompted in the data cell, upload [`data/Final Round Data.xlsx`](data/Final%20Round%20Data.xlsx).
+- **Local Jupyter:** Keep `notebooks/FINAL_RASIO.ipynb` and `data/Final Round Data.xlsx` in the same folder, install dependencies if needed, and run all cells top to bottom:
 
 ```bash
 pip install pandas openpyxl statsmodels scipy matplotlib seaborn
@@ -114,10 +114,10 @@ A successful run prints `ICC = 0.0821` in section 3 and reproduces the exact M1�
 | File | Contents |
 |---|---|
 | [`index.html`](index.html) | Self-contained interactive dashboard |
-| [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) | Full Python analysis notebook with outputs |
-| [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx) | Dataset (900 students, 30 schools) |
-| [`README.md`](README.md), [`README.id.md`](README.id.md) | Documentation in English and Indonesian |
-| [`CHANGELOG.md`](CHANGELOG.md), [`CHANGELOG.id.md`](CHANGELOG.id.md) | Commit-by-commit change history in English and Indonesian |
+| [`notebooks/FINAL_RASIO.ipynb`](notebooks/FINAL_RASIO.ipynb) | Full Python analysis notebook with outputs |
+| [`data/Final Round Data.xlsx`](data/Final%20Round%20Data.xlsx) | Dataset (900 students, 30 schools) |
+| [`README.md`](README.md), [`README.id.md`](docs/README.id.md) | Documentation in English and Indonesian |
+| [`docs/CHANGELOG.md`](docs/CHANGELOG.md), [`docs/CHANGELOG.id.md`](docs/CHANGELOG.id.md) | Commit-by-commit change history in English and Indonesian |
 | [`LICENSE`](LICENSE) | MIT License for the code |
 
 ## License

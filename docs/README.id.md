@@ -1,11 +1,11 @@
 # Analisis Multilevel Prestasi Matematika Siswa
 
-[English](README.md) · **Bahasa Indonesia**
+[English](../README.md) · **Bahasa Indonesia**
 
 Analisis multilevel (*linear mixed model*) dan dashboard HTML interaktif yang mengkaji faktor penentu nilai matematika pada 900 siswa yang bersarang di 30 sekolah, serta menjawab apakah intervensi sebaiknya menyasar siswa, sekolah, atau keduanya.
 
-- **File dashboard interaktif:** [`index.html`](index.html)
-- **Notebook analisis & data:** [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) · [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx)
+- **File dashboard interaktif:** [`index.html`](../index.html)
+- **Notebook analisis & data:** [`notebooks/FINAL_RASIO.ipynb`](../notebooks/FINAL_RASIO.ipynb) · [`data/Final Round Data.xlsx`](../data/Final%20Round%20Data.xlsx)
 
 ## Pertanyaan penelitian dan jawabannya
 
@@ -51,7 +51,7 @@ Efek tetap pada M3 (per 1 SD tiap prediktor):
 
 ## Cara membaca dashboard
 
-[`index.html`](index.html) adalah dashboard HTML satu berkas yang mandiri (font dan Chart.js tertanam; tanpa proses build). Jelajahi ke-12 tab pada bilah navigasi atas:
+[`index.html`](../index.html) adalah dashboard HTML satu berkas yang mandiri (font dan Chart.js tertanam; tanpa proses build). Jelajahi ke-12 tab pada bilah navigasi atas:
 
 | Kelompok tab | Tab di layar | Hal yang bisa dilihat |
 |---|---|---|
@@ -74,7 +74,7 @@ Survei mengambil 30 sekolah dan 30 siswa per sekolah (total 900 siswa) tanpa nil
 | 2, sekolah | `facility` | Kualitas fasilitas belajar |
 | 2, sekolah | `teacher_exp` | Lama pengalaman guru matematika (tahun) |
 
-Prediktor level 1 distandardisasi (z-score) atas 900 siswa dan prediktor level 2 atas 30 sekolah sehingga koefisien dibaca sebagai efek per 1 SD. Keempat model (M1 Null, M2 Siswa, M3 Lengkap, M4 + *random slope* `study_hours`) diestimasi di Python dengan `statsmodels` `MixedLM` (REML untuk estimasi; ML untuk LRT, AIC, dan BIC), dilengkapi pemeriksaan OLS *cluster-robust*, regresi dua tahap, *leave-one-school-out*, dan model kontekstual eksploratif. Di [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx), nama kolom memakai titik (`study.hours`, `prior.score`, `teacher.exp`, `math.score`) lalu diubah notebook menjadi garis bawah.
+Prediktor level 1 distandardisasi (z-score) atas 900 siswa dan prediktor level 2 atas 30 sekolah sehingga koefisien dibaca sebagai efek per 1 SD. Keempat model (M1 Null, M2 Siswa, M3 Lengkap, M4 + *random slope* `study_hours`) diestimasi di Python dengan `statsmodels` `MixedLM` (REML untuk estimasi; ML untuk LRT, AIC, dan BIC), dilengkapi pemeriksaan OLS *cluster-robust*, regresi dua tahap, *leave-one-school-out*, dan model kontekstual eksploratif. Di [`data/Final Round Data.xlsx`](../data/Final%20Round%20Data.xlsx), nama kolom memakai titik (`study.hours`, `prior.score`, `teacher.exp`, `math.score`) lalu diubah notebook menjadi garis bawah.
 
 ## Keterbatasan
 
@@ -98,10 +98,10 @@ Buka http://localhost:8000 di browser (hentikan dengan `Ctrl+C`). Karena `index.
 
 ### 2. Mereproduksi notebook analisis
 
-Seluruh alur Python berada di [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb):
+Seluruh alur Python berada di [`notebooks/FINAL_RASIO.ipynb`](../notebooks/FINAL_RASIO.ipynb):
 
-- **Google Colab:** Buka [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) lalu jalankan semua sel. Saat sel data meminta unggahan file, pilih [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx).
-- **Jupyter lokal:** Letakkan `FINAL_RASIO.ipynb` dan `Final Round Data.xlsx` di folder yang sama, pasang paket bila perlu, lalu jalankan semua sel dari atas ke bawah:
+- **Google Colab:** Buka [`notebooks/FINAL_RASIO.ipynb`](../notebooks/FINAL_RASIO.ipynb) lalu jalankan semua sel. Saat sel data meminta unggahan file, pilih [`data/Final Round Data.xlsx`](../data/Final%20Round%20Data.xlsx).
+- **Jupyter lokal:** Letakkan `notebooks/FINAL_RASIO.ipynb` dan `data/Final Round Data.xlsx` di folder yang sama, pasang paket bila perlu, lalu jalankan semua sel dari atas ke bawah:
 
 ```bash
 pip install pandas openpyxl statsmodels scipy matplotlib seaborn
@@ -113,13 +113,13 @@ Notebook berhasil dijalankan bila bagian 3 mencetak `ICC = 0.0821` dan bagian 9 
 
 | File | Isi |
 |---|---|
-| [`index.html`](index.html) | Dashboard interaktif mandiri |
-| [`FINAL_RASIO.ipynb`](FINAL_RASIO.ipynb) | Notebook analisis Python lengkap dengan output |
-| [`Final Round Data.xlsx`](Final%20Round%20Data.xlsx) | Dataset (900 siswa, 30 sekolah) |
-| [`README.md`](README.md), [`README.id.md`](README.id.md) | Dokumentasi dalam bahasa Inggris dan Indonesia |
-| [`CHANGELOG.id.md`](CHANGELOG.id.md), [`CHANGELOG.md`](CHANGELOG.md) | Riwayat perubahan per commit dalam bahasa Indonesia dan Inggris |
-| [`LICENSE`](LICENSE) | Lisensi MIT untuk kode |
+| [`index.html`](../index.html) | Dashboard interaktif mandiri |
+| [`notebooks/FINAL_RASIO.ipynb`](../notebooks/FINAL_RASIO.ipynb) | Notebook analisis Python lengkap dengan output |
+| [`data/Final Round Data.xlsx`](../data/Final%20Round%20Data.xlsx) | Dataset (900 siswa, 30 sekolah) |
+| [`README.md`](../README.md), [`README.id.md`](README.id.md) | Dokumentasi dalam bahasa Inggris dan Indonesia |
+| [`docs/CHANGELOG.id.md`](CHANGELOG.id.md), [`docs/CHANGELOG.md`](CHANGELOG.md) | Riwayat perubahan per commit dalam bahasa Indonesia dan Inggris |
+| [`LICENSE`](../LICENSE) | Lisensi MIT untuk kode |
 
 ## Lisensi
 
-Kode di repositori ini dirilis dengan [Lisensi MIT](LICENSE). Data, gambar, dan pustaka dari sumber lain tetap mengikuti lisensi dan ketentuan masing-masing.
+Kode di repositori ini dirilis dengan [Lisensi MIT](../LICENSE). Data, gambar, dan pustaka dari sumber lain tetap mengikuti lisensi dan ketentuan masing-masing.

@@ -8,7 +8,8 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ## Contents
 
-- [2026-12-14: Add MIT License](#2026-12-14-add-mit-license)
+- [2026-12-16: Manage files location](#2026-12-16-manage-files-location)
+- [`f571845` (2026-12-14): Add MIT License](#f571845-2026-12-14-add-mit-license)
 - [`91829f2` (2026-12-12): Distinguish school intercept and random slope variance](#91829f2-2026-12-12-distinguish-school-intercept-and-random-slope-variance)
 - [`f622f9b` · 2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#f622f9b-2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
 - [`5c2d7db` · 2026-12-06 — Add bilingual per-commit changelogs and link from READMEs](#5c2d7db-2026-12-06-add-bilingual-per-commit-changelogs-and-link-from-readmes)
@@ -21,7 +22,24 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ---
 
-## 2026-12-14: Add MIT License
+## 2026-12-16: Manage files location
+
+Organized root files into `docs/` (Indonesian README and changelogs), `data/` (`Final Round Data.xlsx`), and `notebooks/` (`FINAL_RASIO.ipynb`), updating notebook local data lookup and README links.
+
+### Changed files (8)
+
+- `M` `README.md` — Updated relative links and repository structure
+- `R` `Final Round Data.xlsx` -> `data/Final Round Data.xlsx` — Moved from `Final Round Data.xlsx` to `data/Final Round Data.xlsx`
+- `R` `CHANGELOG.id.md` -> `docs/CHANGELOG.id.md` — Moved from `CHANGELOG.id.md` to `docs/CHANGELOG.id.md`
+- `M` `docs/CHANGELOG.id.md` — Backfilled previous commit hash and recorded file reorganization
+- `R` `CHANGELOG.md` -> `docs/CHANGELOG.md` — Moved from `CHANGELOG.md` to `docs/CHANGELOG.md`
+- `M` `docs/CHANGELOG.md` — Backfilled previous commit hash and recorded file reorganization
+- `R` `README.id.md` -> `docs/README.id.md` — Moved from `README.id.md` to `docs/README.id.md`
+- `R` `FINAL_RASIO.ipynb` -> `notebooks/FINAL_RASIO.ipynb` — Moved from `FINAL_RASIO.ipynb` to `notebooks/FINAL_RASIO.ipynb`
+
+---
+
+## `f571845` (2026-12-14): Add MIT License
 
 Added an MIT License for the code, so others may reuse it as long as the copyright notice stays with it. Both READMEs now have a License section, which also says that data, images, and libraries from other sources keep their own terms.
 
