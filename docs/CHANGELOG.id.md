@@ -8,7 +8,8 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ## Daftar Isi
 
-- [2026-12-16: Merapikan lokasi berkas](#2026-12-16-merapikan-lokasi-berkas)
+- [2026-12-18: Gabungkan penggambaran ulang saat ukuran berubah](#2026-12-18-gabungkan-penggambaran-ulang-saat-ukuran-berubah)
+- [`ce945be` (2026-12-16): Merapikan lokasi berkas](#ce945be-2026-12-16-merapikan-lokasi-berkas)
 - [`f571845` (2026-12-14): Menambahkan Lisensi MIT](#f571845-2026-12-14-menambahkan-lisensi-mit)
 - [`91829f2` (2026-12-12): Membedakan varians intersep dan lereng acak sekolah](#91829f2-2026-12-12-membedakan-varians-intersep-dan-lereng-acak-sekolah)
 - [`f622f9b` · 2026-12-07 — Pembaruan catatan perubahan dwibahasa dengan daftar isi dan penjelasan berkas](#f622f9b-2026-12-07-pembaruan-catatan-perubahan-dwibahasa-dengan-daftar-isi-dan-penjelasan-berkas)
@@ -22,7 +23,23 @@ Keterangan status: `A` Ditambahkan · `M` Diubah · `D` Dihapus · `R` Diganti n
 
 ---
 
-## 2026-12-16: Merapikan lokasi berkas
+## 2026-12-18: Gabungkan penggambaran ulang saat ukuran berubah
+
+Ringkasan menggambar ulang 900 titik hanya saat ukuran kanvas berubah ketika jendela diubah. Dasbor tetap berupa satu berkas HTML.
+
+### Ringkasan perubahan
+
+- **`src/app.js`** Jadwalkan paling banyak satu pemeriksaan ukuran per bingkai dan lewati panel tersembunyi.
+
+### Berkas berubah (5)
+
+- `M` `index.html` — Tanamkan aplikasi baru dan ikon halaman lokal.
+- `A` `src/app.js` — Jadwalkan paling banyak satu pemeriksaan ukuran per bingkai dan lewati panel tersembunyi.
+- `A` `src/build.py` — Bangun ulang skrip tertanam dari berkas sumber.
+- `M` `docs/CHANGELOG.md` — Catat perubahan dan tautkan commit sebelumnya.
+- `M` `docs/CHANGELOG.id.md` — Catat perubahan dan tautkan commit sebelumnya.
+
+## `ce945be` (2026-12-16): Merapikan lokasi berkas
 
 Merapikan berkas root ke `docs/` (README Indonesia dan catatan perubahan), `data/` (`Final Round Data.xlsx`), dan `notebooks/` (`FINAL_RASIO.ipynb`), serta memperbarui jalur baca data di notebook dan tautan README.
 

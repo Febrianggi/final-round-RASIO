@@ -8,7 +8,8 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ## Contents
 
-- [2026-12-16: Manage files location](#2026-12-16-manage-files-location)
+- [2026-12-18: Coalesce dashboard resize redraws](#2026-12-18-coalesce-dashboard-resize-redraws)
+- [`ce945be` (2026-12-16): Manage files location](#ce945be-2026-12-16-manage-files-location)
 - [`f571845` (2026-12-14): Add MIT License](#f571845-2026-12-14-add-mit-license)
 - [`91829f2` (2026-12-12): Distinguish school intercept and random slope variance](#91829f2-2026-12-12-distinguish-school-intercept-and-random-slope-variance)
 - [`f622f9b` · 2026-12-07 — Overhaul bilingual changelogs with navigation and annotated file lists](#f622f9b-2026-12-07-overhaul-bilingual-changelogs-with-navigation-and-annotated-file-lists)
@@ -22,7 +23,23 @@ Status legend: `A` Added · `M` Modified · `D` Deleted · `R` Renamed
 
 ---
 
-## 2026-12-16: Manage files location
+## 2026-12-18: Coalesce dashboard resize redraws
+
+The overview redraws its 900 points only when the canvas dimensions change during resize. The dashboard remains a single HTML file.
+
+### What changed
+
+- **`src/app.js`** Schedule at most one resize check per frame and skip hidden views.
+
+### Changed files (5)
+
+- `M` `index.html` — Embed the new application and declare a local favicon.
+- `A` `src/app.js` — Schedule at most one resize check per frame and skip hidden views.
+- `A` `src/build.py` — Rebuild the inline script from the source file.
+- `M` `docs/CHANGELOG.md` — Record the changes and link the previous commit.
+- `M` `docs/CHANGELOG.id.md` — Record the changes and link the previous commit.
+
+## `ce945be` (2026-12-16): Manage files location
 
 Organized root files into `docs/` (Indonesian README and changelogs), `data/` (`Final Round Data.xlsx`), and `notebooks/` (`FINAL_RASIO.ipynb`), updating notebook local data lookup and README links.
 
